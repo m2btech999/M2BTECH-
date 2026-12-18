@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M2BTECH - Solutions technologiques internationales</title>
+<meta name="description" content="M2BTECH connecte les fabricants internationaux aux marchés africains. Solutions technologiques, énergie, industrie, agriculture, BTP et intelligence artificielle.">
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;color:#172b45;background:#f5f8fc;line-height:1.7}
+header{background:#061a35;padding:15px 5%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.logo img{width:190px;height:auto;max-height:90px;object-fit:contain}
+nav{display:flex;gap:16px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-weight:bold;font-size:14px}
+nav a:hover{color:#ff9b24}
+.hero{background:linear-gradient(120deg,#061a35,#0876b5);color:white;text-align:center;padding:90px 20px}
+.hero h1{font-size:45px;margin-bottom:15px}
+.hero h2{color:#ffad42;margin-bottom:15px}
+.hero p{max-width:800px;margin:12px auto;font-size:18px}
+.btn{display:inline-block;background:#ff9b24;color:#061a35;padding:13px 23px;border-radius:7px;text-decoration:none;font-weight:bold;margin:18px 6px}
+section{padding:65px 7%}
+h2{text-align:center;color:#0876b5;font-size:30px;margin-bottom:30px}
+.intro{max-width:900px;margin:auto;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.card{background:white;padding:25px;border-radius:12px;box-shadow:0 4px 18px #00000010;border-bottom:4px solid #0876b5}
+.icon{font-size:36px}
+.card h3{color:#0876b5;margin:10px 0}
+.partnership{background:#e7f1fa;text-align:center}
+.partnership p{max-width:850px;margin:12px auto}
+.contact{background:#061a35;color:white;text-align:center}
+.contact h2{color:white}
+footer{background:#031126;color:white;text-align:center;padding:25px}
+@media(max-width:600px){
+.hero h1{font-size:32px}
+header{justify-content:center;gap:15px}
+nav{justify-content:center}
+section{padding:45px 6%}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">
+<a href="#accueil">
+<img src="logo-m2btech-video.png" alt="Logo officiel M2BTECH">
+</a>
+</div>
+<nav>
+<a href="#accueil">Accueil</a>
+<a href="#entreprise">Présentation</a>
+<a href="#activites">Activités</a>
+<a href="#partenaires">Partenariats</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<main>
+
+<div class="hero" id="accueil">
+<h1>M2BTECH</h1>
+<h2>Une entreprise internationale</h2>
+<p>Connecter les marchés africains aux innovations mondiales.</p>
+<p>Votre partenaire en solutions technologiques, équipements industriels et distribution internationale.</p>
+<a class="btn" href="#activites">Nos activités</a>
+<a class="btn" href="#contact">Nous contacter</a>
+</div>
+
+<section id="entreprise">
+<h2>Qui sommes-nous ?</h2>
+<div class="intro">
+<p><strong>M2BTECH</strong> est une entreprise internationale spécialisée dans les solutions technologiques, la représentation commerciale, les partenariats industriels et la distribution de produits innovants.</p>
+<p>Notre mission est de connecter les fabricants et fournisseurs internationaux aux marchés africains, en facilitant les opportunités commerciales entre entreprises, grossistes et distributeurs.</p>
+<p>Nous développons un réseau de partenaires internationaux pour proposer des technologies et équipements adaptés aux besoins du marché africain.</p>
+</div>
+</section>
+
+<section id="activites">
+<h2>Nos domaines d'activité</h2>
+<div class="grid">
+
+<div class="card">
+<div class="icon">☀️</div>
+<h3>Énergie solaire</h3>
+<p>Panneaux solaires, pompes solaires, batteries, moteurs et solutions énergétiques.</p>
+</div>
+
+<div class="card">
+<div class="icon">🌱</div>
+<h3>Agriculture et irrigation</h3>
+<p>Tracteurs, équipements agricoles, pompes et systèmes d'irrigation.</p>
+</div>
+
+<div class="card">
+<div class="icon">🏗️</div>
+<h3>BTP et construction</h3>
+<p>Bétonnières, machines à fabriquer des briques et équipements de construction.</p>
+</div>
+
+<div class="card">
+<div class="icon">🤖</div>
+<h3>Intelligence artificielle</h3>
+<p>Logiciels IA, automatisation et solutions numériques pour les entreprises.</p>
+</div>
+
+<div class="card">
+<div class="icon">🏭</div>
+<h3>Industrie et équipements</h3>
+<p>Machines industrielles, équipements de production et transformation alimentaire.</p>
+</div>
+
+<div class="card">
+<div class="icon">❄️</div>
+<h3>Froid et climatisation</h3>
+<p>Réfrigération, climatisation et froid industriel.</p>
+</div>
+
+<div class="card">
+<div class="icon">🚗</div>
+<h3>Automobile et mobilité</h3>
+<p>Véhicules, pièces détachées et solutions de mobilité.</p>
+</div>
+
+<div class="card">
+<div class="icon">📡</div>
+<h3>Télécommunications</h3>
+<p>Équipements de télécommunication, connectivité et technologies numériques.</p>
+</div>
+
+<div class="card">
+<div class="icon">🌍</div>
+<h3>Import-export et distribution</h3>
+<p>Représentation de fabricants, partenariats commerciaux et distribution internationale.</p>
+</div>
+
+</div>
+</section>
+
+<section class="partnership" id="partenaires">
+<h2>Partenariats internationaux</h2>
+<p>M2BTECH recherche des fabricants, usines, industriels et fournisseurs internationaux souhaitant développer leur présence en Afrique.</p>
+<p>Nous collaborons avec les grossistes, distributeurs, entreprises et professionnels à la recherche de solutions innovantes.</p>
+<p>Ensemble, construisons des relations commerciales durables entre les fabricants internationaux et les marchés africains.</p>
+<a class="btn" href="mailto:Contact.m2btech@gmail.com?subject=Partenariat%20M2BTECH">Devenir partenaire</a>
+</section>
+
+<section class="contact" id="contact">
+<h2>Contactez M2BTECH</h2>
+<p>Vous êtes fabricant, fournisseur, grossiste, distributeur ou entrepreneur ?</p>
+<p>Discutons de vos projets et opportunités commerciales.</p>
+<p><strong>Email :</strong> Contact.m2btech@gmail.com</p>
+<p><strong>WhatsApp :</strong> +212 604 592 950</p>
+<a class="btn" href="https://wa.me/212604592950?text=Bonjour%20M2BTECH%2C%20je%20souhaite%20collaborer%20avec%20votre%20entreprise.">WhatsApp</a>
+<a class="btn" href="mailto:Contact.m2btech@gmail.com">Envoyer un email</a>
+</section>
+
+</main>
+
+<footer>
+<p><strong>M2BTECH</strong> – Une entreprise internationale</p>
+<p>Innovons aujourd'hui, bâtissons demain.</p>
+<p>© 2026 M2BTECH. Tous droits réservés.</p>
+</footer>
+
+</body>
+</html>
